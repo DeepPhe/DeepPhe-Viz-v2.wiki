@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ## Patient Info
-- [Patient Demographics](Patient-Demographics.md)
+- [Patient Demographics](Patient-Demographics)
   - [Patient ID](Patient-Demographics.md)
   - [Demographic Info](Patient-Demographics.md)
   - [Associated Cancer Identifiers](Patient-Demographics.md)
