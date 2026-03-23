@@ -3,16 +3,15 @@
 
 ## Patient Info
 - [Patient Demographics](Patient-Demographics)
-  - [Patient ID](Patient-Demographics.md)
-  - [Demographic Info](Patient-Demographics.md)
-  - [Associated Cancer Identifiers](Patient-Demographics.md)
-- [Cancer and Tumor Details](Cancer-and-Tumor-Details.md)
-  - []
+  - [Patient ID](Patient-Demographics)
+  - [Demographic Info](Patient-Demographics)
+  - [Associated Cancer Identifiers](Patient-Demographics)
+- [Cancer and Tumor Details](Cancer-and-Tumor-Details)
 
 ## Timelines
-- [Event Timeline](Event-Timeline.md)
-- [Patient Document Timeline](Patient-Document-Timeline.md)
+- [Event Timeline](Event-Timeline)
+- [Patient Document Timeline](Patient-Document-Timeline)
 
 ## Patient Document
-- [Filters](Filters.md)
-- [Document Panel](Document-Panel.md)
+- [Filters](Filters)
+- [Document Panel](Document-Panel)
