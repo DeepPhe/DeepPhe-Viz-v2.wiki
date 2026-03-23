@@ -2,6 +2,10 @@
 
 This section provides detailed information about cancers and tumors associated with the patient.
 
+includes:
+Location, Laterality, Grade, Stage, Genes, TNM.
+
+![Cancer and Tumor Details](images/Base_CaTD.png)
 ## Interactive Features
 
 - Clickable concepts (highlighted in blue)
@@ -16,7 +20,12 @@ Displays:
 - Confidence
 - Source documents
 
+![Populated Details Panel](images/Selected_Concept_CaTD.png)
+
+
 ## Timeline Highlighting
 
 When a concept is selected:
 - Related documents are highlighted in the Patient Document Timeline
+
+![Highlighted Documents](images/CaTD_highlights.png)

@@ -11,4 +11,4 @@ Including a Patients:
 - Age of Last Encounter
 - Age of First Encounter
 
-![Event Timeline](images/Patient-ID-Demographics.png)
+![Patient Demographics](images/Patient-ID-Demographics.png)
