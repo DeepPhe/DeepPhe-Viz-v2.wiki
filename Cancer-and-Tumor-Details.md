@@ -2,8 +2,13 @@
 
 This section provides detailed information about cancers and tumors associated with the patient.
 
-includes:
-Location, Laterality, Grade, Stage, Genes, TNM.
+Displays:
+- Location 
+- Laterality 
+- Grade 
+- Stage 
+- Genes 
+- TNM
 
 ![Cancer and Tumor Details](images/Base_CaTD.png)
 ## Interactive Features
