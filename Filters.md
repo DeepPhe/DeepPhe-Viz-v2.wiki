@@ -12,7 +12,7 @@ Filters allow you to refine what is displayed in the document panel.
 - Filter by semantic group
 - Unselected groups appear greyed out
 
-![concept Filter](images/Group_Filter_tab.png)
+![concept Filter](images/group_filter_tab.png)
 ## Confidence Filter
 
 - Displays a distribution of confidence levels
