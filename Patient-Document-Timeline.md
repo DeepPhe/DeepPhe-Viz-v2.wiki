@@ -3,6 +3,11 @@
 Displays all patient documents across a timeline. Patient documents are represented by a circle.
 
 ![Patient Documents Timeline](images/base_PDT.png)
+
+1. Document Episode Type
+2. Document
+3. Zoom Bar
+
 ## Features
 
 ### 1. Document Episode Type
