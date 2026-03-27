@@ -3,6 +3,15 @@ Displays patient-related events over time.
 
 ![ET](images/ET_All_Patient_Events.png)
 
+1. Event Occurrence
+2. Event Selection \
+2.1. Hover Information
+3. Date Anchors
+4. Filtering
+5. Collapsing Lane
+6. Zoom Functionality
+7. Color Coding
+
 ## Features
 
 ### 1. Event Occurrence
@@ -25,7 +34,7 @@ Hovering over an event shows:
 
 ![hover_ET](images/hover_ET.png)
 
-### 3. Common Data points
+### 3. Date Anchors
 - There are opaque dotted lines that vertically go through the timeline. They represent specified dates from patient documents
 
 ![data anchor](images/date_anchor.png)
