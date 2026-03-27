@@ -1,5 +1,7 @@
 ### Overview
 - [Home](Home)
+### Flows
+- [Event Document Flow](Event-Document-Flow)
 ### Patient Info
 - [Patient Demographics](Patient-Demographics)
 - [Cancer and Tumor Details](Cancer-and-Tumor-Details)
@@ -9,3 +11,4 @@
 ### Patient Document
 - [Filters](Filters)
 - [Document Panel](Document-Panel)
+
