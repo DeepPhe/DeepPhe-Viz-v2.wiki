@@ -4,7 +4,7 @@ Displays patient-related events over time.
 ![ET](images/ET_All_Patient_Events.png)
 
 1. Event Occurrence
-2. Event Selection
+2. Event Selection \
 2.1. Hover Information
 3. Date Anchors
 4. Filtering
