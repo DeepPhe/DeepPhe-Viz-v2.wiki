@@ -2,7 +2,7 @@
 
 1. I choose an event
 ![step 1](images/EDF_1.png)
-In the image there are multiple highlighted events, I only selected one. Multiple events can be highlighted because they all contain the same event.
+In the image's treatment lane there are multiple highlighted(black outline) events, I only selected one. Multiple time spans of an event can be highlighted because they all contain the same event.
 In this example the event is "Carboplatin"
 2. I scroll down to the Patient Document Timeline
 ![step 2](images/EDF_2.png)
