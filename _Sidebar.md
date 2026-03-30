@@ -11,4 +11,5 @@
 ### Patient Document
 - [Filters](Filters)
 - [Document Panel](Document-Panel)
-
+### Dictionary
+- [Definitions](Definitions)

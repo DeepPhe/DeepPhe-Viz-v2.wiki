@@ -13,7 +13,7 @@ Displays:
 ![Cancer and Tumor Details](images/Base_CaTD.png)
 ## Interactive Features
 
-- Clickable concepts (highlighted in blue)
+- Clickable Attributes (highlighted in blue)
 - Selecting a concept populates the Details panel
 
 ## Details Panel
@@ -30,7 +30,7 @@ Displays:
 
 ## Timeline Highlighting
 
-When a concept is selected:
+When a Attribute is selected:
 - Related documents are highlighted in the Patient Document Timeline
 
 ![Highlighted Documents](images/CaTD_highlights.png)
