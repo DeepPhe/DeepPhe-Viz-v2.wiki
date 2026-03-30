@@ -29,7 +29,7 @@ quick navigation and contextual understanding.
 
 ## Visual Indicators
 
-- **Black outline (Event)**: Indicates the selected event in the treatment lane.
+- **Black outline (Event)**: Indicates the selected time span which contains event(s).
 - **Yellow ring (Document)**: Indicates documents that contain the selected event.
 - **Black outline (Document)**: Indicates the currently selected document.
 - **Highlighted text (Concepts)**: Extracted concepts within the document.
