@@ -1,6 +1,11 @@
 # Patient Data Viewer Documentation
 
-This tool allows users to explore patient data, including cancer details, timelines of events, and associated medical documents.
+## Overview
+
+The Patient Data Viewer is an interactive tool for exploring patient records,
+including demographics, cancer details, clinical events, timelines, and
+associated medical documents. It connects high-level patient information with
+detailed clinical evidence in a unified interface.
 
 ## Key Features
 
